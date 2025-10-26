@@ -1,0 +1,40 @@
+id,ciudad,anio,usodomestica,usocomercial,usoindustrial
+1,Acapulco de Juárez,2022,21.97,,
+2,Aguascalientes,2022,31.76,47.33,60.83
+3,Atizapán de Zaragoza,2022,30.00,59.62,59.62
+4,Cancún,2022,31.08,44.99,24.36
+5,Chetumal (Ciudad Chetumal),2022,31.08,44.99,24.36
+6,Chihuahua,2022,21.77,34.38,31.99
+7,Ciudad Delicias,2022,28.55,28.21,39.53
+8,Ciudad de México,2022,27.85,,
+9,Ciudad Victoria,2022,16.65,27.05,28.69
+10,Colima,2022,15.48,,
+11,Cuautitlán Izcalli,2022,17.91,45.08,50.21
+12,Cuernavaca,2022,10.23,12.24,30.70
+13,Culiacán,2022,13.17,22.32,27.71
+14,Gómez Palacio,2022,13.44,32.11,43.84
+15,Guadalajara,2022,19.12,31.26,33.05
+16,Guanajuato,2022,29.55,35.56,81.78
+17,Hermosillo,2022,19.34,67.06,67.06
+18,Irapuato,2022,21.40,27.21,34.29
+19,La Paz,2022,20.45,45.91,52.17
+20,Leon de los Aldama (leon),2022,42.14,73.09,67.95
+21,Mérida,2022,8.21,10.55,10.55
+22,Naucalpan de Juárez,2022,28.48,46.94,49.11
+23,Oaxaca (Oaxaca de Juárez),2022,9.78,,
+24,Pachuca de Soto,2022,43.02,,
+25,Querétaro,2022,41.72,67.81,81.49
+26,Reynosa (Ciudad Reynosa),2022,11.71,21.23,25.71
+27,Saltillo,2022,16.27,25.03,25.03
+28,San Juan del Rio,2022,11.46,22.81,33.20
+29,San Luis Potosí,2022,19.25,,
+30,Tlalnepantla de Baz,2022,28.11,54.59,58.93
+31,Tlaquepaque,2022,15.73,26.12,30.20
+32,Tlaxcala (Tlaxcala de Xicotencatl),2022,10.10,,
+33,Toluca de Lerdo,2022,22.40,45.41,47.68
+34,Torreón,2022,14.77,,
+35,Tula de Allende,2022,9.26,15.93,33.24
+36,Tultitlán de Mariano Escobedo,2022,16.86,41.78,43.35
+37,Tuxtla Gutiérrez,2022,21.19,29.36,37.28
+38,Veracruz,2022,27.74,27.41,31.45
+39,Zapopan,2022,7.93,17.23,17.23

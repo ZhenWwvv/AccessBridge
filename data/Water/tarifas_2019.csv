@@ -1,0 +1,53 @@
+id,ciudad,anio,usodomestica,usocomercial,usoindustrial
+1,Acapulco de Juárez,2019,19.45,41.59,
+2,Aguascalientes,2019,26.94,40.15,51.63
+3,Atizapán de Zaragoza,2019,26.34,52.35,
+4,Campeche,2019,,,
+5,Cancún,2019,30.05,38.53,23.53
+6,Chetumal (Ciudad Chetumal),2019,,,
+7,Chihuahua,2019,16.76,17.93,22.89
+8,Chilpancingo de los Bravo,2019,7.93,22.77,29.23
+9,Ciudad Delicias,2019,15.60,21.67,23.97
+10,Ciudad de México,2019,,,
+11,Ciudad Juárez,2019,16.89,20.30,
+12,Colima,2019,13.64,19.47,18.08
+13,Cuautitlán Izcalli,2019,14.94,47.07,52.23
+14,Cuernavaca,2019,7.68,9.63,16.08
+15,Culiacán,2019,11.54,19.43,24.26
+16,Durango,2019,21.84,40.01,79.99
+17,Ensenada,2019,20.10,71.27,71.27
+18,Gómez Palacio,2019,13.45,40.06,54.29
+19,Guadalajara,2019,16.39,28.32,29.16
+20,Guanajuato,2019,25.81,30.45,70.04
+21,Hermosillo,2019,16.73,69.01,
+22,Irapuato,2019,18.76,22.99,28.88
+23,La Paz,2019,15.24,34.23,36.71
+24,Leon de los Aldama (leon),2019,29.61,52.08,63.30
+25,Mérida,2019,4.95,6.29,6.29
+26,Mexicali,2019,6.52,48.49,48.49
+27,Monterrey,2019,,,
+28,Morelia,2019,27.66,35.30,46.91
+29,Naucalpan de Juárez,2019,27.69,45.72,47.79
+30,Oaxaca (Oaxaca de Juárez),2019,,,
+31,Pachuca de Soto,2019,39.27,36.27,
+32,Puebla (Heroica Puebla),2019,25.71,26.87,26.87
+33,Querétaro,2019,29.89,49.43,58.92
+34,Reynosa (Ciudad Reynosa),2019,,,
+35,Saltillo,2019,16.20,24.92,24.92
+36,San Juan del Rio,2019,12.99,25.75,41.40
+37,San Luis Potosí,2019,25.04,37.96,48.67
+38,Tepic,2019,22.17,54.67,88.78
+39,Tijuana,2019,25.38,76.58,76.58
+40,Tlalnepantla de Baz,2019,24.69,48.28,52.09
+41,Tlaquepaque,2019,13.33,24.03,25.87
+42,Tlaxcala (Tlaxcala de Xicotencatl),2019,,51.93,
+43,Toluca de Lerdo,2019,16.84,33.01,33.01
+44,Torreón,2019,14.49,43.11,44.90
+45,Tula de Allende,2019,8.28,14.61,30.48
+46,Tultitlán de Mariano Escobedo,2019,14.33,35.33,35.33
+47,Tuxtla Gutiérrez,2019,19.07,24.07,29.89
+48,Veracruz,2019,68.33,71.26,82.18
+49,Villahermosa,2019,1.53,6.79,19.78
+50,Xalapa Enríquez,2019,,,
+51,Zacatecas,2019,,,
+52,Zapopan,2019,15.26,27.02,27.02

@@ -1,0 +1,53 @@
+id,ciudad,anio,usodomestica,usocomercial,usoindustrial
+1,Acapulco de Juárez,2018,18.55,41.18,48.73
+2,Aguascalientes,2018,23.90,35.62,45.80
+3,Atizapán de Zaragoza,2018,24.85,49.24,49.24
+4,Campeche,2018,0.00,,
+5,Cancún,2018,22.03,31.94,17.06
+6,Chetumal (Ciudad Chetumal),2018,22.03,31.94,17.06
+7,Chihuahua,2018,13.50,15.10,13.02
+8,Chilpancingo de los Bravo,2018,6.77,12.10,24.77
+9,Ciudad Delicias,2018,14.10,18.45,21.34
+10,Ciudad de México,2018,23.48,34.41,34.41
+11,Ciudad Juárez,2018,15.50,17.68,17.97
+12,Colima,2018,14.26,17.82,17.82
+13,Cuautitlán Izcalli,2018,14.92,41.01,46.57
+14,Cuernavaca,2018,6.61,8.94,14.57
+15,Culiacán,2018,11.01,18.55,23.16
+16,Durango,2018,10.67,21.23,40.46
+17,Ensenada,2018,19.47,68.68,68.68
+18,Gómez Palacio,2018,12.58,32.30,41.57
+19,Guadalajara,2018,15.26,27.02,27.83
+20,Guanajuato,2018,23.89,28.26,65.00
+21,Hermosillo,2018,16.73,59.49,59.49
+22,Irapuato,2018,18.27,21.67,27.22
+23,La Paz,2018,14.36,28.69,35.20
+24,Leon de los Aldama (leon),2018,29.22,60.49,71.38
+25,Mérida,2018,3.90,5.72,5.72
+26,Mexicali,2018,6.30,46.80,46.80
+27,Monterrey,2018,17.31,25.08,25.08
+28,Morelia,2018,27.37,32.94,45.44
+29,Naucalpan de Juárez,2018,25.34,41.77,43.78
+30,Oaxaca (Oaxaca de Juárez),2018,8.78,13.63,18.21
+31,Pachuca de Soto,2018,37.40,34.54,49.64
+32,Puebla (Heroica Puebla),2018,33.05,28.56,28.56
+33,Querétaro,2018,33.71,55.75,38.65
+34,Reynosa (Ciudad Reynosa),2018,9.53,17.31,20.95
+35,Saltillo,2018,13.37,20.55,20.55
+36,San Juan del Rio,2018,9.98,22.30,38.65
+37,San Luis Potosí,2018,20.25,30.38,40.50
+38,Tepic,2018,15.65,20.85,33.25
+39,Tijuana,2018,24.57,73.20,73.20
+40,Tlalnepantla de Baz,2018,25.40,47.77,51.70
+41,Tlaquepaque,2018,10.27,18.97,19.83
+42,Tlaxcala (Tlaxcala de Xicotencatl),2018,10.30,52.08,97.36
+43,Toluca de Lerdo,2018,15.59,30.57,30.57
+44,Torreón,2018,13.59,37.68,39.24
+45,Tula de Allende,2018,7.89,13.71,28.61
+46,Tultitlán de Mariano Escobedo,2018,13.68,31.12,31.12
+47,Tuxtla Gutiérrez,2018,19.07,24.07,29.89
+48,Veracruz,2018,13.70,13.84,15.55
+49,Villahermosa,2018,1.03,4.00,4.68
+50,Xalapa Enríquez,2018,25.81,29.90,36.12
+51,Zacatecas,2018,11.08,12.49,14.22
+52,Zapopan,2018,11.99,19.29,19.29

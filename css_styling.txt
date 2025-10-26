@@ -1,0 +1,96 @@
+.custom-tabs .tab-content {
+    border: none !important;
+    padding: 0 !important;
+    background-color: #2b2b2b !important;
+}
+.custom-tabs .tab {
+    background-color: #343a40 !important;
+    font-size: 14px !important;
+    padding: 5px 10px !important;
+    border: 1px solid #454d55 !important;
+    border-radius: 0.25rem !important;
+    color: #ffffff !important;
+    display: inline-block !important;
+    margin-right: 10px !important;
+}
+.custom-tabs .tab:hover {
+    background-color: #495057 !important;
+}
+.custom-tabs .tab-active {
+    background-color: #495057 !important;
+    border-bottom: 2px solid #007bff !important;
+    color: #ffffff !important;
+}
+body {
+    background-color: #343a40 !important;
+    color: #ffffff !important;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+}
+.dropdown-menu.show {
+    background-color: #343a40 !important;
+}
+.dropdown-item {
+    color: #ffffff !important;
+}
+.dropdown-item:hover {
+    background-color: #495057 !important;
+}
+.dropdown-menu {
+    background-color: #343a40 !important;
+    border: 1px solid #454d55 !important;
+}
+.dropdown-divider {
+    border-top: 1px solid #454d55 !important;
+}
+.form-control {
+    background-color: #495057 !important;
+    color: #ffffff !important;
+    border: 1px solid #454d55 !important;
+}
+.form-control:focus {
+    background-color: #495057 !important;
+    color: #ffffff !important;
+    border: 1px solid #007bff !important;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25) !important;
+}
+.text-center {
+    color: #ffffff !important;
+}
+/* Custom styles for Dash dropdown */
+.Select-menu-outer, .Select-menu {
+    background-color: #343a40 !important;
+    color: #ffffff !important;
+}
+.Select-option {
+    color: #ffffff !important;
+}
+.Select-option:hover {
+    background-color: #495057 !important;
+}
+.Select-control {
+    background-color: #495057 !important;
+    color: #ffffff !important;
+    border: 1px solid #454d55 !important;
+}
+.Select-control:hover {
+    border: 1px solid #007bff !important;
+}
+.Select-placeholder {
+    color: #ffffff !important;
+}
+.Select-arrow-zone {
+    color: #ffffff !important;
+}
+.tab-content {
+    background-color: #2b2b2b !important;
+    color: #ffffff !important;
+}
+.nav-link {
+    color: #ffffff !important;
+}
+.nav-link.active {
+    background-color: #495057 !important;
+    color: #ffffff !important;
+}

@@ -1,0 +1,157 @@
+{
+    "Bureaucracy": [
+        {
+            "sub_category": "Electronic Government",
+            "link": "https://en.www.inegi.org.mx/programas/encig/2023/#tabular_data",
+            "description": "Measures the percentage of government services available online."
+        },
+        {
+            "sub_category": "Government Corruption Perception",
+            "link": "",
+            "description": "Assesses public perception of corruption within government institutions."
+        },
+        {
+            "sub_category": "Business Friendliness of Government",
+            "link": "",
+            "description": "Evaluates how conducive the government is to business operations."
+        }
+    ],
+    "Macroeconomic": [
+        {
+            "sub_category": "Economic & Industrial Complexity",
+            "link": "https://www.economia.gob.mx/datamexico/en/profile/economic_complexity/1",
+            "description": "Analyzes the complexity of economic and industrial activities."
+        }
+    ],
+    "Input/Costs": [
+        {
+            "sub_category": "Electricity Prices",
+            "link": "https://www.cenace.gob.mx/Paginas/SIM/Reportes/PreEnerServConMDA.aspx",
+            "description": "Tracks the cost of electricity for industrial use."
+        },
+        {
+            "sub_category": "Power and Water Supply",
+            "link": "https://connectingmexico.com/servicios",
+            "description": "Details the availability and reliability of power and water supply."
+        },
+        {
+            "sub_category": "Water Prices",
+            "link": "https://connectingmexico.com/servicios",
+            "description": "Provides information on water pricing for businesses."
+        },
+        {
+            "sub_category": "Water Prices",
+            "link": "https://portal.conagua.gob.mx/Tarifas/paginas/Consultas.aspx",
+            "description": "Detailed water tariffs and pricing information."
+        },
+        {
+            "sub_category": "Water Prices",
+            "link": "https://imco.org.mx/wp-content/uploads/2023/08/Investigacion_Costo-real-del-agua-en-Mexico_31082023-1.pdf",
+            "description": "Investigative report on the real cost of water in Mexico."
+        },
+        {
+            "sub_category": "Water Prices",
+            "link": "https://datos.gob.mx/busca/dataset/indicadores-de-crecimiento-verde--innovacion-oportunidades-economicas-y-politicas-publica",
+            "description": "Green growth indicators including water pricing."
+        },
+        {
+            "sub_category": "Industrial Real Estate Prices",
+            "link": "",
+            "description": "Information on the cost of industrial real estate."
+        },
+        {
+            "sub_category": "Gas Price",
+            "link": "",
+            "description": "Tracks the pricing of gas for industrial purposes."
+        },
+        {
+            "sub_category": "Natural Disasters",
+            "link": "https://api.imco.org.mx/release/latest/vendor/imco/indices-api/documentos/Competitividad/%C3%8Dndice%20de%20Competitividad%20Urbana/2023-11-29_0900%20%C3%8Dndice%20de%20Competitividad%20Urbana%202023/Documentos%20de%20resultados/2023%20%20Anexo%20metodol%C3%B3gico.pdf",
+            "description": "Assessment of natural disaster risks and their impact."
+        }
+    ],
+    "Labor and Talent": [
+        {
+            "sub_category": "Turnover Rate",
+            "link": "https://www.inegi.org.mx/rnm/index.php/catalog/847",
+            "description": "Measures the rate at which employees leave and join organizations."
+        },
+        {
+            "sub_category": "Educational: Egresados de Nivel Medio Superior, Nivel Superior y Nivel Posgrado",
+            "link": "https://datos.gob.mx/busca/dataset/egresados-de-nivel-medio-superior-nivel-superior-y-nivel-posgrado",
+            "description": "Statistics on graduates from various educational levels."
+        },
+        {
+            "sub_category": "Educational: Media Superior Education Labor",
+            "link": "https://datos.gob.mx/busca/dataset/porcentaje-de-la-poblacion-hablante-de-lengua-indigena-mayor-a-18-anos-que-ha-terminado-la-educ",
+            "description": "Data on labor force with upper secondary education."
+        },
+        {
+            "sub_category": "Educational: Upper Secondary Education Labor",
+            "link": "https://datos.gob.mx/busca/dataset/porcentaje-de-la-poblacion-hablante-de-lengua-indigena-mayor-a-18-anos-que-ha-terminado-la-educ1",
+            "description": "Information on labor force with upper secondary education."
+        },
+        {
+            "sub_category": "Average Salaries",
+            "link": "https://www.inegi.org.mx/sistemas/olap/proyectos/bd/encuestas/hogares/enoe/2010_pe_ed15/po.asp?s=est&proy=enoe_pe_ed15_po&p=enoe_pe_ed15",
+            "description": "Data on average salaries across different sectors."
+        },
+        {
+            "sub_category": "Education Year of People 25+",
+            "link": "",
+            "description": "Average years of education for individuals aged 25 and older."
+        },
+        {
+            "sub_category": "Criminal Incidents",
+            "link": "https://www.inegi.org.mx/app/areasgeograficas/?ag=19#collapse-Indicadores",
+            "description": "Statistics on criminal incidents and their impact on labor."
+        },
+        {
+            "sub_category": "Salaries of Relevant Occupations",
+            "link": "https://www.economia.gob.mx/datamexico/en/profile/occupation/profesionistas-y-tecnicos",
+            "description": "Information on salaries for key occupations."
+        },
+        {
+            "sub_category": "Workforce Number of Relevant Occupations",
+            "link": "https://www.economia.gob.mx/datamexico/en/profile/occupation/profesionistas-y-tecnicos",
+            "description": "Data on the workforce in relevant occupations."
+        },
+        {
+            "sub_category": "STEM / Engineering Graduates",
+            "link": "https://www.inegi.org.mx/rnm/index.php/catalog/847",
+            "description": "Statistics on graduates from STEM and engineering programs."
+        },
+        {
+            "sub_category": "Labor Strikes",
+            "link": "https://www.inegi.org.mx/app/areasgeograficas/?ag=19#collapse-Indicadores",
+            "description": "Data on labor strikes and their frequency."
+        },
+        {
+            "sub_category": "Employed in Manufacturing",
+            "link": "https://www.inegi.org.mx/sistemas/olap/proyectos/bd/encuestas/hogares/enoe/2010_pe_ed15/po.asp?s=est&proy=enoe_pe_ed15_po&p=enoe_pe_ed15",
+            "description": "Number of people employed in the manufacturing sector."
+        },
+        {
+            "sub_category": "Universities and Technical Institutions",
+            "link": "",
+            "description": "List and details of universities and technical institutions."
+        }
+    ],
+    "Logistics & Infrastructure": [
+        {
+            "sub_category": "Industrial Parks",
+            "link": "https://www.economia.gob.mx/datamexico/es/profile/geo/saltillo#industrial-parks",
+            "description": "Information on industrial parks and their locations."
+        },
+        {
+            "sub_category": "Location and Logistics",
+            "link": "https://developers.google.com/maps/apis-by-platform",
+            "description": "Details on location logistics and accessibility."
+        },
+        {
+            "sub_category": "Water Treatment",
+            "link": "",
+            "description": "Data on water treatment facilities and their efficiency."
+        }
+    ]
+}
